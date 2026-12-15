@@ -4,7 +4,7 @@
 #
 # Digest-pinned like every other dependency here. Dependabot refreshes it: the
 # docker ecosystem watches `/.clusterfuzzlite` and follows the `v1` tag.
-FROM gcr.io/oss-fuzz-base/base-builder-python:v1@sha256:a7d264f69c3de7d5d82503d99e3007502c01fac2151c8e2b207d52375dd30136
+FROM gcr.io/oss-fuzz-base/base-builder-python:v1@sha256:63ec2069b22b836288c00fca89029c41e14d08590f022fe3386d091c25d79c98
 
 # bash to run the script under test, git so the branch segment is fuzzed too
 # rather than skipped. jq is not installed here — the fuzzer runs in a different
